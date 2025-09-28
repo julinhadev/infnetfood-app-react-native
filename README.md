@@ -1,11 +1,72 @@
-# Sample Snack app
+InfnetFood - Projeto Final de React Native
+📝 Descrição do Projeto
+InfnetFood é um aplicativo de delivery de comidas desenvolvido como projeto final para a disciplina de "Desenvolvimento Mobile com React Native". A aplicação simula um fluxo completo, desde a autenticação do usuário, visualização de categorias e produtos, até a finalização de um pedido no checkout.
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Este projeto foi desenvolvido utilizando Expo e React Native, e abrange os principais conceitos da disciplina, como navegação, gerenciamento de estado, componentes de UI, e integração com funcionalidades nativas.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+✨ Funcionalidades Implementadas
+Fluxo de Autenticação: Tela de login que separa a área pública da área logada do aplicativo.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+Navegação:
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+Navegação em abas (Bottom Tabs) para as seções principais: Início, Carrinho, Pedidos, Mapa, Perfil e Ajustes.
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+Navegação em pilha (Stack) para fluxos internos, como ir de uma categoria para a lista de produtos.
+
+Listagem de Produtos: Tela inicial com categorias e uma tela de detalhe para listar os produtos.
+
+Carrinho de Compras: Gerenciamento de estado local para adicionar e visualizar itens no carrinho, com cálculo de total.
+
+Simulação de Mapa: Tela com uma imagem estática simulando um mapa de restaurantes.
+
+Checkout: Tela para revisão do pedido e confirmação.
+
+Tema Claro/Escuro: Tela de configurações para permitir ao usuário alternar entre os temas.
+
+Notificações Locais: Envio de uma notificação simulada ao confirmar um pedido.
+
+🚀 Como Executar o Projeto
+Este projeto foi desenvolvido com Expo e pode ser executado facilmente através do Expo Go.
+
+Clone o repositório:
+
+git clone https://github.com/julinhadev/infnetfood-app-react-native
+
+Instale as dependências:
+
+cd InfnetFood
+npm install
+
+Inicie o projeto:
+
+npx expo start
+
+Abra no seu celular:
+
+Baixe o aplicativo Expo Go na App Store ou Google Play.
+
+Escaneie o QR Code que aparecerá no seu terminal.
+
+📸 Screenshots (Exemplos)
+Login
+<img width="344" height="598" alt="image" src="https://github.com/user-attachments/assets/9eebfa5b-cefa-4929-9c63-a303f4a95589" />
+
+Home
+<img width="310" height="597" alt="image" src="https://github.com/user-attachments/assets/5ee76aba-4417-432d-8c13-30b1c84ffb01" />
+
+Carrinho
+<img width="320" height="572" alt="image" src="https://github.com/user-attachments/assets/c414f506-9742-4d8d-93d9-d45b910d77c6" />
+
+Tema Escuro
+<img width="322" height="578" alt="image" src="https://github.com/user-attachments/assets/b140fb4b-f4aa-4ff3-9238-4dc9c5e7c847" />
+
+🛠️ Tecnologias Utilizadas
+React Native
+
+Expo
+
+React Navigation (Stack & Bottom Tabs)
+
+Expo Notifications
+
+Desenvolvido por Juliane Oliveira.

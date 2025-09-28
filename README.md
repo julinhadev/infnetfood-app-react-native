@@ -1,5 +1,7 @@
 InfnetFood - Projeto Final de React Native
+
 📝 Descrição do Projeto
+
 InfnetFood é um aplicativo de delivery de comidas desenvolvido como projeto final para a disciplina de "Desenvolvimento Mobile com React Native". A aplicação simula um fluxo completo, desde a autenticação do usuário, visualização de categorias e produtos, até a finalização de um pedido no checkout.
 
 Este projeto foi desenvolvido utilizando Expo e React Native, e abrange os principais conceitos da disciplina, como navegação, gerenciamento de estado, componentes de UI, e integração com funcionalidades nativas.
